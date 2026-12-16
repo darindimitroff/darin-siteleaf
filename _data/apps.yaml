@@ -1,0 +1,29 @@
+- title: Chop-Chop
+  bgColor: "#FFEDE5"
+  color: "#C03B00"
+  url: /apps/chop-chop
+  excerpt: Chop-Chop is a home cook's best friend. Tell it what's in your kitchen and it writes you a recipe, with a picture, the steps and the nutrition. It also keeps your pantry, scans your food and tracks what you eat.
+
+- title: Sunlight
+  bgColor: "#FFF4C2"
+  color: "#866500"
+  url: /apps/sunlight
+  excerpt: Sunlight is the first camera-based infinite canvas window manager for Mac. Every window you have open lives on one endless canvas. Pinch out to see your whole day, click a window and you're in it. Free and open source.
+
+- title: Agents
+  bgColor: "#FFE8F3"
+  color: "#CE006E"
+  url: /apps/agents
+  excerpt: Agents is a new native home for your coding agents on Mac, iPhone and Apple Watch. See what they're doing and answer them when you're away from your desk. Coming soon.
+
+- title: UP!
+  bgColor: "#E8EDFF"
+  color: "#375BEE"
+  url: /apps/up
+  excerpt: UP! is a strength training log for people who lift. Start a set and your Apple Watch counts the reps and logs it for you. Keep track of your PRs and ask a coach that knows your last four weeks. For iPhone, Apple Watch and the web.
+
+- title: Whole Space Catalog
+  bgColor: "#DFF7FC"
+  color: "#06748E"
+  url: /apps/whole-space-catalog
+  excerpt: Whole Space Catalog turns Wikipedia into a galaxy you can fly through. Each of its seven million articles is a body in orbit. Steer a ship between them, stop at one and read it.

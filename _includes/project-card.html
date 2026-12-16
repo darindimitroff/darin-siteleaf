@@ -1,0 +1,9 @@
+        <li class="col-12 col-sm-6 flex">
+                <a href="{{include.project.url}}" target="_self" class="card w-100 flex flex-column justify-between pv3 mb3 fw5 br1" style="background-color: {{include.project.bgColor}}; color: {{include.project.color}}; box-shadow: 0 0 .5rem .25rem {{include.project.bgColor}}AA, 0 .25rem .25rem 0 {{include.project.bgColor}}55; border: 1px solid {{include.project.color}}33">
+                    <div>
+                        <h3 class="f3 b lh-title mb1 ">{{include.project.title}}</h3>
+                        <p class="mb2 db">{{ include.project.excerpt | remove: '<p>' | remove: '</p>' }}</p>
+                    </div>
+                    <p class="b mb0 arrow">Read more</p>
+                </a>
+            </li>

@@ -14,20 +14,22 @@
     </ul>
 </section>
 
+<!-- My apps -->
+<section>
+    <h2 class="f4 b lh-copy ph2 mb3 dib br-pill ph3 pv1 bg-grey">My apps</h2>
+    <ul class="row list mb3">
+    {% for project in site.data.apps %}
+{% include project-card.html project=project %}
+    {% endfor %}
+    </ul>
+</section>
+
 <!-- Portfolio -->
 <section>
     <h2 class="f4 b lh-copy ph2 mb3 dib br-pill ph3 pv1 bg-grey">Work</h2>
     <ul class="row list mb3">
     {% for project in site.data.work %}
-        <li class="col-12 col-sm-6 flex">
-                <a href="{{project.url}}" target="_self" class="card w-100 flex flex-column justify-between pv3 mb3 fw5 br1" style="background-color: {{project.bgColor}}; color: {{project.color}}; box-shadow: 0 0 .5rem .25rem {{project.bgColor}}AA, 0 .25rem .25rem 0 {{project.bgColor}}55; border: 1px solid {{project.color}}33">
-                    <div>
-                        <h3 class="f3 b lh-title mb1 ">{{project.title}}</h3>
-                        <p class="mb2 db">{{ project.excerpt | remove: '<p>' | remove: '</p>' }}</p>
-                    </div>
-                    <p class="b mb0 arrow">Read more</p>
-                </a>
-            </li>
+{% include project-card.html project=project %}
     {% endfor %}
     </ul>
 </section>

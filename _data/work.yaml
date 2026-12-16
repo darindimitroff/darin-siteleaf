@@ -1,3 +1,9 @@
+- title: Ploy
+  bgColor: "#F0EFF0"
+  color: "#6B696B"
+  url: /work/ploy
+  excerpt: Ploy is an agentic AI platform for websites. As a design engineer, I design and ship the product in code. So far that's visual editing on the canvas, the chat you use to work with Ploy, and making the whole app feel right on a phone.
+
 - title: Webflow
   bgColor: "#E7F0FE"
   color: "#146EF5"

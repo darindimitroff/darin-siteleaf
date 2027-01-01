@@ -5,7 +5,7 @@ tags:
 - sunlight
 - macos
 - engineering
-excerpt: Sunlight is a window manager for macOS that replaces the desktop with one endless, zoomable canvas. macOS has no API for any of this, so the project became a long series of questions put to the operating system, each answered by a small experiment. This is the story in the order it happened.
+excerpt: "Sunlight is a window manager for macOS that replaces the desktop with one endless, zoomable canvas. Every open window lives somewhere on it. Pinch out and you see all of them at once, live, video still playing. Fly into one and it is the real window at 1:1, pixel for pixel."
 ---
 
 <style>
@@ -29,10 +29,6 @@ excerpt: Sunlight is a window manager for macOS that replaces the desktop with o
 </div>
 
 [Sunlight](https://sunlight.software) is a window manager for macOS that replaces the desktop with one endless, zoomable canvas. Every open window lives somewhere on it. Pinch out and you see all of them at once, live, video still playing. Fly into one and it is the real window at 1:1, pixel for pixel.
-
-I am a product designer by trade. Sunlight is [open source](https://github.com/spacefarm-digital/sunlight) and in beta. Today it is about 44,000 lines of Swift with 674 tests, plus about 2,000 lines of C that run inside the Dock.
-
-macOS has no API for any of this. So the project became a long series of questions put to the operating system, each answered by a small experiment. This post tells the story in the order it happened: the first prototype, the move into the Dock, the launch, and the method I ended up with.
 
 ## 1. It started with one question
 

@@ -9,7 +9,7 @@ excerpt: "Sunlight is a window manager for macOS that replaces the desktop with 
 ---
 
 <style>
-.wm-note{border-left:3px solid #ff4f00;background:rgba(128,134,160,.12);padding:.75rem 1rem;border-radius:.2rem;margin-bottom:1.5rem;font-size:.9rem}
+.wm-note{border-left:3px solid #ff4f00;background:rgba(128,134,160,.12);padding:.75rem 1rem;border-radius:0 .2rem .2rem 0;margin-bottom:1.5rem;font-size:.9rem}
 .cms .wm-note p{margin:0}
 .wm-fig{--wm-ink:#2c334e;--wm-quiet:#5a6180;--wm-edge:#9aa0b8;--wm-accent:#ff4f00;--wm-tint:rgba(128,134,160,.12);margin:1.75rem 0 1.75rem 50%;transform:translateX(-50%);width:min(46rem,calc(100vw - 2rem))}
 .night .wm-fig{--wm-ink:#fefefe;--wm-quiet:#b9bfd6;--wm-edge:#6c7596;--wm-tint:rgba(233,235,241,.08)}
